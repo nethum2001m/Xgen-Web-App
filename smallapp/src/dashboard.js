@@ -8,7 +8,7 @@ import { FaFolderMinus } from "react-icons/fa";
 const Dashboard = () => {
     const navigate = useNavigate();
     const [searchQuery, setSearchQuery] = useState('');
-    const [data, setData] = useState(null);
+    const [, setData] = useState(null);
     const [formsData, setFormsData] = useState(null);
     const [templateData, setTemplateData] = useState(null);
     const [sectionData, setSectionData] = useState(null);
