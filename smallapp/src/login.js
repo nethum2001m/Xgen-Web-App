@@ -33,7 +33,7 @@ const Login = () => {
                 <form className="login-form" onSubmit={fullfillsubmit}>
                     <div className="form-inputs">
                         <div className="input-group">
-                            <label className="sr-only">Email</label>
+                            <label className="sr-only">Enter Email</label>
                             <input
                                 type="email"
                                 name="email"
@@ -45,7 +45,7 @@ const Login = () => {
                             />
                         </div>
                         <div className="input-group password-group">
-                            <label className="sr-only">Password</label>
+                            <label className="sr-only">Enter Password</label>
                             <input
                                 type={showPassword ? "text" : "password"}
                                 name="password"
