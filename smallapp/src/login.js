@@ -41,7 +41,7 @@ const Login = () => {
                                 onChange={(e) => setData({...data, email: e.target.value})}
                                 required
                                 className="form-input"
-                                placeholder="Email"
+                                placeholder="Enter Email"
                             />
                         </div>
                         <div className="input-group password-group">
@@ -53,7 +53,7 @@ const Login = () => {
                                 onChange={(e) => setData({...data, password: e.target.value})}
                                 required
                                 className="form-input password-input"
-                                placeholder="Password"
+                                placeholder="Enter Password"
                             />
                             <div 
                                 className="password-toggle"
